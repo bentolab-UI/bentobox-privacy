@@ -3,26 +3,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>bentoBOX. — Política de Privacidade / Privacy Policy</title>
+  <title>Política de Privacidade — BentoBOX.</title>
   <style>
     :root {
-      --bg: #0f1117;
-      --card: #181b24;
-      --border: #272c3a;
-      --text: #f1f5f9;
-      --muted: #94a3b8;
-      --accent: #7c5cff;
-      --accent-soft: rgba(124, 92, 255, 0.16);
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #00a3c4;
+      --border: #e2e8f0;
     }
-    @media (prefers-color-scheme: light) {
+    @media (prefers-color-scheme: dark) {
       :root {
-        --bg: #f8fafc;
-        --card: #ffffff;
-        --border: #e2e8f0;
-        --text: #0f172a;
-        --muted: #475569;
-        --accent: #6c3fe0;
-        --accent-soft: rgba(108, 63, 224, 0.10);
+        --bg: #0b1120;
+        --card: #111827;
+        --text: #f8fafc;
+        --muted: #94a3b8;
+        --accent: #38bdf8;
+        --border: #1e293b;
       }
     }
     * { box-sizing: border-box; }
@@ -39,252 +37,216 @@
       margin: 0 auto;
     }
     header {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 24px;
-      padding: 28px;
-      margin-bottom: 20px;
-    }
-    .top-bar {
       display: flex;
-      flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
+      flex-wrap: wrap;
       gap: 12px;
-      margin-bottom: 12px;
+      margin-bottom: 24px;
     }
-    .brand {
-      font-size: 1.5rem;
-      font-weight: 800;
-      letter-spacing: -0.03em;
+    h1 {
+      margin: 0;
+      font-size: 1.9rem;
+      letter-spacing: -0.02em;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-top: 4px;
     }
     .lang-switch {
       display: flex;
-      gap: 6px;
+      gap: 8px;
     }
     .lang-switch button {
       border: 1px solid var(--border);
-      background: transparent;
-      color: var(--muted);
-      padding: 6px 12px;
+      background: var(--card);
+      color: var(--text);
+      padding: 6px 14px;
       border-radius: 999px;
       font-weight: 600;
-      font-size: 0.85rem;
       cursor: pointer;
     }
     .lang-switch button.active {
       background: var(--accent);
-      border-color: var(--accent);
       color: #ffffff;
+      border-color: var(--accent);
     }
-    .meta {
-      font-size: 0.9rem;
-      color: var(--muted);
-    }
-    section {
+    .card {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 20px;
-      padding: 22px 26px;
-      margin-bottom: 16px;
+      padding: 24px;
+      margin-bottom: 18px;
     }
-    h1 { font-size: 1.65rem; margin: 6px 0 8px; }
-    h2 { font-size: 1.15rem; margin: 0 0 10px; color: var(--accent); }
-    p { margin: 0 0 10px; }
-    ul { margin: 6px 0 0 18px; padding: 0; }
-    li { margin-bottom: 8px; }
-    .highlight {
-      background: var(--accent-soft);
-      border-left: 4px solid var(--accent);
-      padding: 12px 14px;
-      border-radius: 10px;
-      margin-top: 10px;
-      font-size: 0.95rem;
+    h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      color: var(--accent);
     }
-    .lang-block { display: none; }
-    .lang-block.active { display: block; }
+    h3 {
+      margin: 18px 0 6px;
+      font-size: 1.02rem;
+    }
+    p, li {
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+    strong { color: var(--text); }
+    ul { padding-left: 20px; margin: 8px 0 0; }
+    code {
+      background: rgba(148, 163, 184, 0.16);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.86rem;
+      color: var(--text);
+    }
+    .hidden { display: none; }
     footer {
       text-align: center;
       color: var(--muted);
       font-size: 0.85rem;
-      margin-top: 28px;
+      margin-top: 32px;
     }
   </style>
 </head>
 <body>
   <div class="container">
     <header>
-      <div class="top-bar">
-        <div class="brand">bentoBOX.</div>
-        <div class="lang-switch">
-          <button id="btn-pt" class="active" onclick="setLang('pt')">Português</button>
-          <button id="btn-en" onclick="setLang('en')">English</button>
-          <button id="btn-es" onclick="setLang('es')">Español</button>
-        </div>
+      <div>
+        <h1>BentoBOX.</h1>
+        <div class="badge" id="subtitle">Política de Privacidade • Última atualização: Dezembro de 2026</div>
       </div>
-      <div class="meta">Package ID: <code>com.bentobox.widgets</code> • Última atualização / Last updated: 2026</div>
+      <div class="lang-switch">
+        <button id="btn-pt" class="active" onclick="setLang('pt')">Português</button>
+        <button id="btn-en" onclick="setLang('en')">English</button>
+      </div>
     </header>
 
-    <!-- ===================== PORTUGUÊS ===================== -->
-    <div id="lang-pt" class="lang-block active">
-      <section>
-        <h1>Política de Privacidade — bentoBOX.</h1>
-        <p>O <strong>bentoBOX.</strong> (<code>com.bentobox.widgets</code>) é um aplicativo de personalização e widgets para Android projetado com foco em privacidade. <strong>Nós não coletamos, vendemos, alugamos nem enviamos seus dados pessoais para servidores próprios.</strong></p>
-        <div class="highlight">
-          Quase todo o processamento do bentoBOX. acontece <strong>100% localmente no seu dispositivo</strong>. As permissões solicitadas são opcionais e usadas exclusivamente para exibir informações nos widgets que você escolher ativar.
-        </div>
-      </section>
-
-      <section>
-        <h2>1. Permissões e Dados Acessados no Dispositivo</h2>
+    <!-- PORTUGUÊS -->
+    <main id="lang-pt">
+      <section class="card">
+        <h2>1. Compromisso Local-First</h2>
+        <p>O <strong>BentoBOX.</strong> (<code>com.bentobox.widgets</code>) é um aplicativo de widgets para Android projetado com foco em privacidade:</p>
         <ul>
-          <li><strong>Localização (Aproximada e Precisa):</strong> usada apenas para obter a previsão do tempo da sua região no widget de Clima. Apenas as coordenadas necessárias são enviadas ao provedor público de meteorologia para consultar o clima atual, sem armazenar histórico ou vincular à sua identidade.</li>
-          <li><strong>Saúde e Fitness / Health Connect (Passos, Batimentos Cardíacos, Calorias e Atividade Física):</strong> usada exclusivamente para exibir suas métricas de saúde nos widgets de Saúde e Resumo Diário. <em>O uso de informações recebidas do Health Connect pelo bentoBOX. segue integralmente a Política de Permissões do Health Connect, incluindo os requisitos de Uso Limitado (Limited Use).</em> Nenhum dado de saúde sai do seu aparelho, é compartilhado com terceiros ou usado para publicidade.</li>
-          <li><strong>Estatísticas de Uso de Aplicativos (<code>PACKAGE_USAGE_STATS</code>):</strong> usada exclusivamente pelo widget de <strong>Tempo de Tela</strong> para calcular e exibir localmente o tempo total de uso e os aplicativos mais utilizados no dia. Nenhum registro de uso é transmitido para fora do dispositivo.</li>
-          <li><strong>Lista de Aplicativos Instalados:</strong> usada localmente pelo widget <strong>Apps Favoritos</strong> e pelos atalhos configuráveis para exibir nomes e ícones reais dos apps que você escolher abrir pela tela inicial.</li>
-          <li><strong>Calendário (<code>READ_CALENDAR</code>):</strong> leitura exclusivamente local dos seus eventos e compromissos para exibição nos widgets de Calendário, Relógio e Resumo Diário.</li>
-          <li><strong>Contatos (<code>READ_CONTACTS</code>):</strong> leitura exclusivamente local de nomes, fotos e telefones apenas dos contatos que você selecionar manualmente para o widget de Contatos Rápidos.</li>
-          <li><strong>Acesso a Notificações e Controles de Mídia:</strong> usado localmente pelo widget Player de Música para ler título, artista e capa da faixa em reprodução e controlar play/pausa/faixas.</li>
-          <li><strong>Bluetooth e Armazenamento:</strong> usados localmente para exibir nível de bateria de dispositivos Bluetooth conectados e espaço usado/livre do aparelho nos respectivos widgets.</li>
-          <li><strong>Fotos Selecionadas pelo Usuário:</strong> usadas localmente no widget Moldura de Fotos, acessando apenas as imagens escolhidas manualmente por você.</li>
-          <li><strong>Tarefas e Contagem Regressiva:</strong> tarefas, lembretes e eventos criados no app são salvos exclusivamente no armazenamento local do dispositivo.</li>
+          <li><strong>Sem servidores próprios e sem conta obrigatória:</strong> não coletamos, vendemos nem armazenamos dados pessoais em servidores do desenvolvedor.</li>
+          <li><strong>Sem anúncios ou rastreadores de terceiros:</strong> não utilizamos SDKs de publicidade ou analytics comportamental.</li>
+          <li><strong>Processamento local:</strong> notas, tarefas, contagens regressivas, contatos favoritos, fotos selecionadas, eventos de agenda, tempo de tela, métricas de saúde e temas ficam armazenados exclusivamente no seu aparelho.</li>
         </ul>
       </section>
 
-      <section>
-        <h2>2. Widget de Notícias e Links Externos</h2>
-        <p>O widget de Notícias do <strong>bentoBOX.</strong> exibe manchetes obtidas por meio de feeds RSS públicos, com base exclusivamente nos tópicos de interesse selecionados pelo usuário no próprio dispositivo. Nenhum dado pessoal, histórico de leitura ou identificador do usuário é coletado, armazenado ou compartilhado com servidores próprios.</p>
-        <p>Ao tocar em uma notícia, o usuário é direcionado ao site externo do veículo de imprensa original por meio do navegador do dispositivo, ficando sujeito aos termos e à política de privacidade do respectivo site.</p>
-      </section>
+      <section class="card">
+        <h2>2. Permissões e Uso de Dados</h2>
 
-      <section>
-        <h2>3. Compras no App e Assinaturas (Google Play)</h2>
-        <p>Compras de recursos PRO ou assinaturas são processadas integralmente pelo <strong>Google Play Billing</strong>. O bentoBOX. não tem acesso a dados de cartão de crédito, PIX ou informações bancárias — recebe apenas o comprovante de licença do Google Play para liberar e restaurar recursos no dispositivo.</p>
-      </section>
+        <h3>Saúde — Google Health Connect</h3>
+        <p>Permissões opcionais: <code>READ_STEPS</code>, <code>READ_HEART_RATE</code> e <code>READ_ACTIVE_CALORIES_BURNED</code>. Usadas exclusivamente para exibir passos diários, batimentos cardíacos (BPM) e calorias ativas no widget de <strong>Saúde</strong> e no <strong>Resumo do Dia</strong>. O uso dessas informações segue integralmente a <strong>Política de Permissões do Health Connect do Google Play</strong>, incluindo os requisitos de Uso Limitado. Os registros de saúde permanecem 100% no dispositivo e nunca são enviados a servidores externos ou compartilhados com terceiros.</p>
 
-      <section>
-        <h2>4. Controle, Revogação e Exclusão de Dados</h2>
-        <p>Como seus dados e preferências ficam armazenados localmente no dispositivo, você tem controle total: pode revogar qualquer permissão a qualquer momento nas <strong>Configurações do Android</strong>, limpar os dados do aplicativo ou desinstalar o bentoBOX. para remover permanentemente todas as informações locais.</p>
-      </section>
+        <h3>Localização (Clima Automático)</h3>
+        <p>Permissões opcionais: <code>ACCESS_COARSE_LOCATION</code> e <code>ACCESS_FINE_LOCATION</code>. Utilizadas apenas para obter a previsão do tempo da sua região. As coordenadas são enviadas de forma efêmera apenas ao provedor de clima configurado (padrão <strong>Open-Meteo</strong>, fallback <strong>MET Norway</strong> ou provedor opcional escolhido por você com chave própria: <strong>OpenWeatherMap</strong> / <strong>WeatherAPI.com</strong>) e ao Geocoder do Android. Você também pode escolher a cidade manualmente sem conceder localização.</p>
 
-      <section>
-        <h2>5. Privacidade de Crianças e Contato</h2>
-        <p>O bentoBOX. não coleta intencionalmente dados pessoais de crianças ou menores de 13 anos.</p>
-        <p>Em caso de dúvidas sobre esta Política de Privacidade, entre em contato pelo e-mail: <strong><a href="mailto:bentolabsui@gmail.com" style="color: var(--accent);">bentolabsui@gmail.com</a></strong></p>
-      </section>
-    </div>
+        <h3>Calendário e Contatos</h3>
+        <p>Permissões opcionais: <code>READ_CALENDAR</code>, <code>WRITE_CALENDAR</code> e <code>READ_CONTACTS</code>. Usadas somente localmente para exibir e gerenciar compromissos no widget de Calendário/Resumo do Dia e exibir contatos favoritos no widget de Contatos (abrindo o discador ou app de mensagens do sistema ao tocar).</p>
 
-    <!-- ===================== ENGLISH ===================== -->
-    <div id="lang-en" class="lang-block">
-      <section>
-        <h1>Privacy Policy — bentoBOX.</h1>
-        <p><strong>bentoBOX.</strong> (<code>com.bentobox.widgets</code>) is an Android personalization and widgets app designed with privacy first. <strong>We do not collect, sell, rent, or transmit your personal data to our own servers.</strong></p>
-        <div class="highlight">
-          Virtually all processing in bentoBOX. runs <strong>100% locally on your device</strong>. Requested permissions are optional and used solely to display data on the widgets you choose to enable.
-        </div>
-      </section>
+        <h3>Tempo de Tela (Acesso a Dados de Uso)</h3>
+        <p>Permissão especial opcional: <code>PACKAGE_USAGE_STATS</code>. Utilizada localmente via <code>UsageStatsManager</code> para calcular o tempo total de tela do dia e os aplicativos mais usados no widget de <strong>Tempo de Tela</strong>. Nenhum dado de uso sai do dispositivo.</p>
 
-      <section>
-        <h2>1. Permissions and On-Device Data</h2>
+        <h3>Player de Música (Acesso a Notificações de Mídia)</h3>
+        <p>Serviço opcional: <code>BIND_NOTIFICATION_LISTENER_SERVICE</code>. Usado exclusivamente para ler a sessão de mídia ativa (título da faixa, artista, capa e estado de reprodução) via <code>MediaSessionManager</code>. O BentoBOX. não lê, não armazena e não envia notificações pessoais.</p>
+
+        <h3>Bluetooth, Fotos, Apps Favoritos e Notificações</h3>
         <ul>
-          <li><strong>Location (Coarse &amp; Fine):</strong> used solely to fetch local weather forecasts for the Weather widget. Only the required coordinates are sent to the public weather provider, without storing location history or linking it to your identity.</li>
-          <li><strong>Health &amp; Fitness / Health Connect (Steps, Heart Rate, Calories, Activity Recognition):</strong> used solely to display your fitness metrics on the Health and Daily Summary widgets. <em>The use of information received from Health Connect adheres strictly to the Health Connect Permissions Policy, including the Limited Use requirements.</em> Health data never leaves your device, is never shared with third parties, and is never used for advertising.</li>
-          <li><strong>App Usage Statistics (<code>PACKAGE_USAGE_STATS</code>):</strong> used exclusively by the <strong>Screen Time</strong> widget to calculate and display daily screen time and top used apps locally on your device. No usage records are ever transmitted off-device.</li>
-          <li><strong>Installed Apps List:</strong> used locally by the <strong>Favorite Apps</strong> widget and configurable shortcuts to display real app names and icons chosen by you.</li>
-          <li><strong>Calendar (<code>READ_CALENDAR</code>):</strong> read strictly on-device to show upcoming events in the Calendar, Clock, and Daily Summary widgets.</li>
-          <li><strong>Contacts (<code>READ_CONTACTS</code>):</strong> read strictly on-device for names, photos, and phone numbers of contacts you manually select for the Quick Contacts widget.</li>
-          <li><strong>Notification &amp; Media Session Access:</strong> used locally by the Music Player widget to display track title, artist, and album art and control playback.</li>
-          <li><strong>Bluetooth &amp; Storage:</strong> used locally to show connected Bluetooth device battery levels and device storage usage.</li>
-          <li><strong>User-Selected Photos:</strong> accessed locally for the Photo Frame widget using only images manually picked by you.</li>
-          <li><strong>Tasks &amp; Countdowns:</strong> tasks, reminders, and countdown events are stored exclusively in local device storage.</li>
+          <li><strong>Bluetooth (<code>BLUETOOTH_CONNECT</code>):</strong> lê localmente o nome e nível de bateria de acessórios Bluetooth conectados para o widget de Bateria.</li>
+          <li><strong>Fotos:</strong> utiliza o Seletor de Fotos nativo do Android; acessa somente as imagens selecionadas por você.</li>
+          <li><strong>Apps Favoritos:</strong> consulta localmente os aplicativos iniciáveis do aparelho para atalhos de widgets.</li>
+          <li><strong>Notificações e Alarmes (<code>POST_NOTIFICATIONS</code>, <code>SCHEDULE_EXACT_ALARM</code>):</strong> usados para enviar o Resumo do Dia, atualizar o Relógio no minuto exato e aplicar a programação do modo AMOLED.</li>
         </ul>
       </section>
 
-      <section>
-        <h2>2. News Widget and External Links</h2>
-        <p>The <strong>bentoBOX.</strong> News widget displays headlines retrieved from public RSS feeds based solely on the interest topics selected by the user on their device. No personal data, reading history, or user identifiers are collected, stored, or shared with our own servers.</p>
-        <p>When tapping a headline, the user is directed to the original publisher's external website via the device's browser, which is governed by that website's own terms and privacy policy.</p>
-      </section>
-
-      <section>
-        <h2>3. In-App Purchases and Subscriptions (Google Play)</h2>
-        <p>Purchases of PRO features or subscriptions are processed entirely by <strong>Google Play Billing</strong>. bentoBOX. never accesses payment card or banking details—it only receives the license confirmation from Google Play to unlock and restore features.</p>
-      </section>
-
-      <section>
-        <h2>4. Data Control, Revocation, and Deletion</h2>
-        <p>Because your preferences and widget data remain locally on your device, you have full control: you can revoke any permission at any time in <strong>Android Settings</strong>, clear app data, or uninstall bentoBOX. to permanently erase all local data.</p>
-      </section>
-
-      <section>
-        <h2>5. Children's Privacy &amp; Contact</h2>
-        <p>bentoBOX. does not knowingly collect personal information from children under 13.</p>
-        <p>If you have any questions about this Privacy Policy, please contact us at: <strong><a href="mailto:bentolabsui@gmail.com" style="color: var(--accent);">bentolabsui@gmail.com</a></strong></p>
-      </section>
-    </div>
-
-    <!-- ===================== ESPAÑOL ===================== -->
-    <div id="lang-es" class="lang-block">
-      <section>
-        <h1>Política de Privacidad — bentoBOX.</h1>
-        <p><strong>bentoBOX.</strong> (<code>com.bentobox.widgets</code>) es una aplicación de personalización y widgets para Android diseñada priorizando la privacidad. <strong>No recopilamos, vendemos, alquilamos ni enviamos tus datos personales a servidores propios.</strong></p>
-        <div class="highlight">
-          Prácticamente todo el procesamiento de bentoBOX. ocurre <strong>100% de forma local en tu dispositivo</strong>. Los permisos solicitados son opcionales y se utilizan únicamente para mostrar datos en los widgets que decidas activar.
-        </div>
-      </section>
-
-      <section>
-        <h2>1. Permisos y Datos en el Dispositivo</h2>
+      <section class="card">
+        <h2>3. Serviços de Terceiros e Compras (Google Play Billing)</h2>
         <ul>
-          <li><strong>Ubicación (Aproximada y Precisa):</strong> usada únicamente para obtener el pronóstico del clima en el widget de Clima, sin almacenar historial ni vincularlo a tu identidad.</li>
-          <li><strong>Salud y Fitness / Health Connect (Pasos, Frecuencia Cardíaca, Calorías y Actividad):</strong> usada exclusivamente para mostrar tus métricas en los widgets de Salud y Resumen Diario. <em>El uso de la información recibida de Health Connect cumple estrictamente con la Política de Permisos de Health Connect, incluidos los requisitos de Uso Limitado (Limited Use).</em> Ningún dato de salud sale de tu dispositivo ni se usa para publicidad.</li>
-          <li><strong>Estadísticas de Uso de Aplicaciones (<code>PACKAGE_USAGE_STATS</code>):</strong> usada exclusivamente por el widget de <strong>Tiempo de Pantalla</strong> para mostrar localmente el tiempo de uso diario y las apps más utilizadas.</li>
-          <li><strong>Aplicaciones Instaladas:</strong> usada localmente por el widget <strong>Apps Favoritas</strong> y los accesos directos para mostrar nombres e íconos elegidos por el usuario.</li>
-          <li><strong>Calendario (<code>READ_CALENDAR</code>) y Contactos (<code>READ_CONTACTS</code>):</strong> lectura estrictamente local para mostrar eventos y contactos seleccionados manualmente en sus respectivos widgets.</li>
-          <li><strong>Notificaciones/Multimedia, Bluetooth, Almacenamiento y Fotos:</strong> utilizados únicamente de forma local para los widgets de Música, Batería/Bluetooth, Almacenamiento y Marco de Fotos.</li>
-          <li><strong>Tareas y Cuenta Regresiva:</strong> guardados exclusivamente en el almacenamiento local del dispositivo.</li>
+          <li><strong>Clima:</strong> Open-Meteo (<code>api.open-meteo.com</code>), MET Norway (<code>api.met.no</code>) e, opcionalmente por escolha do usuário, OpenWeatherMap ou WeatherAPI.com.</li>
+          <li><strong>Notícias:</strong> Google Notícias RSS (<code>news.google.com/rss</code>), consultando apenas categorias escolhidas e idioma/região do dispositivo.</li>
+          <li><strong>Compras e Assinaturas (BentoBOX PRO):</strong> processadas exclusivamente pelo <strong>Google Play Billing</strong>. O BentoBOX. não tem acesso a dados bancários ou de cartão de crédito.</li>
         </ul>
       </section>
 
-      <section>
-        <h2>2. Widget de Noticias y Enlaces Externos</h2>
-        <p>El widget de Noticias de <strong>bentoBOX.</strong> muestra titulares obtenidos a través de canales RSS públicos, basados únicamente en los temas de interés seleccionados por el usuario en su dispositivo. No se recopilan, almacenan ni comparten datos personales, historial de lectura ni identificadores del usuario con servidores propios.</p>
-        <p>Al tocar una noticia, el usuario es redirigido al sitio web externo del medio original mediante el navegador del dispositivo, sujeto a los términos y a la política de privacidad de dicho sitio.</p>
+      <section class="card">
+        <h2>4. Exclusão de Dados, Crianças e Contato</h2>
+        <p>Você pode revogar qualquer permissão nas Configurações do Android ou no Health Connect, ou excluir todos os dados locais limpando o armazenamento do app ou desinstalando o BentoBOX. O aplicativo não é direcionado a menores de 13 anos.</p>
+        <p><strong>Contato:</strong> contato@bentobox.app</p>
+      </section>
+    </main>
+
+    <!-- ENGLISH -->
+    <main id="lang-en" class="hidden">
+      <section class="card">
+        <h2>1. Local-First Privacy Commitment</h2>
+        <p><strong>BentoBOX.</strong> (<code>com.bentobox.widgets</code>) is an Android home-screen widget app built with privacy first:</p>
+        <ul>
+          <li><strong>No developer servers &amp; no account required:</strong> We do not collect, sell, or store personal data on our own servers.</li>
+          <li><strong>No third-party ads or trackers:</strong> We do not use advertising SDKs or behavioral analytics trackers.</li>
+          <li><strong>On-device storage:</strong> Notes, tasks, countdowns, favorite contacts, selected photos, calendar events, screen time, health metrics, and themes stay strictly on your device.</li>
+        </ul>
       </section>
 
-      <section>
-        <h2>3. Compras dentro de la App y Suscripciones (Google Play)</h2>
-        <p>Las compras de funciones PRO o suscripciones se procesan íntegramente mediante <strong>Google Play Billing</strong>. bentoBOX. no accede a datos de tarjetas ni información bancaria.</p>
+      <section class="card">
+        <h2>2. Permissions &amp; Data Usage</h2>
+
+        <h3>Health — Google Health Connect</h3>
+        <p>Optional permissions: <code>READ_STEPS</code>, <code>READ_HEART_RATE</code>, and <code>READ_ACTIVE_CALORIES_BURNED</code>. Used solely to display daily steps, heart rate (BPM), and active calories on your <strong>Health</strong> and <strong>Daily Summary</strong> widgets. The use of information received from Health Connect adheres strictly to the <strong>Google Play Health Connect Permissions Policy</strong>, including Limited Use requirements. Health data stays 100% on-device and is never sent to external servers or shared with third parties.</p>
+
+        <h3>Location (Automatic Weather)</h3>
+        <p>Optional permissions: <code>ACCESS_COARSE_LOCATION</code> and <code>ACCESS_FINE_LOCATION</code>. Used only to fetch local weather from <strong>Open-Meteo</strong> (default), <strong>MET Norway</strong> (fallback), or an optional user-configured provider (<strong>OpenWeatherMap</strong> / <strong>WeatherAPI.com</strong>) and Android's system Geocoder. You can also set a city manually without granting location permission.</p>
+
+        <h3>Calendar &amp; Contacts</h3>
+        <p>Optional permissions: <code>READ_CALENDAR</code>, <code>WRITE_CALENDAR</code>, and <code>READ_CONTACTS</code>. Used strictly on-device to display/manage calendar events and display favorite contacts (opening the system dialer or SMS app on tap).</p>
+
+        <h3>Screen Time (App Usage Access)</h3>
+        <p>Optional special permission: <code>PACKAGE_USAGE_STATS</code>. Used locally via <code>UsageStatsManager</code> to compute daily screen time and top apps for the <strong>Screen Time</strong> widget. Never transmitted off-device.</p>
+
+        <h3>Music Player (Media Notification Listener)</h3>
+        <p>Optional service: <code>BIND_NOTIFICATION_LISTENER_SERVICE</code>. Used exclusively to read active playback metadata (track title, artist, album art) via <code>MediaSessionManager</code>. Personal notifications are never read, stored, or transmitted.</p>
+
+        <h3>Bluetooth, Photos, Favorite Apps &amp; Notifications</h3>
+        <ul>
+          <li><strong>Bluetooth (<code>BLUETOOTH_CONNECT</code>):</strong> Reads connected audio/wearable battery levels locally for the Battery widget.</li>
+          <li><strong>Photos:</strong> Uses Android's native Photo Picker; accesses only the images you select.</li>
+          <li><strong>Favorite Apps:</strong> Queries launchable apps locally for widget shortcuts.</li>
+          <li><strong>Notifications &amp; Alarms (<code>POST_NOTIFICATIONS</code>, <code>SCHEDULE_EXACT_ALARM</code>):</strong> Used for Daily Summary briefings, accurate Clock updates, and scheduled AMOLED switching.</li>
+        </ul>
       </section>
 
-      <section>
-        <h2>4. Control y Eliminación de Datos</h2>
-        <p>Puedes revocar cualquier permiso en cualquier momento desde la <strong>Configuración de Android</strong>, borrar los datos de la app o desinstalar bentoBOX. para eliminar de forma permanente toda la información local.</p>
+      <section class="card">
+        <h2>3. Third-Party Services &amp; Billing</h2>
+        <ul>
+          <li><strong>Weather:</strong> Open-Meteo (<code>api.open-meteo.com</code>), MET Norway (<code>api.met.no</code>), and optionally user-configured OpenWeatherMap or WeatherAPI.com.</li>
+          <li><strong>News:</strong> Google News RSS (<code>news.google.com/rss</code>), using only chosen topics and device locale.</li>
+          <li><strong>Purchases &amp; Subscriptions (BentoBOX PRO):</strong> Processed exclusively by <strong>Google Play Billing</strong>. BentoBOX. never accesses payment or card details.</li>
+        </ul>
       </section>
 
-      <section>
-        <h2>5. Privacidad Infantil y Contacto</h2>
-        <p>bentoBOX. no recopila intencionadamente datos personales de menores de 13 años.</p>
-        <p>Si tienes preguntas sobre esta Política de Privacidad, contáctanos en: <strong><a href="mailto:bentolabsui@gmail.com" style="color: var(--accent);">bentolabsui@gmail.com</a></strong></p>
+      <section class="card">
+        <h2>4. Data Deletion, Children &amp; Contact</h2>
+        <p>You can revoke any permission in Android Settings or Health Connect at any time, or remove all local data by clearing app storage or uninstalling BentoBOX. This app is not directed to children under 13.</p>
+        <p><strong>Contact:</strong> bentolabsui@gmail.com </p>
       </section>
-    </div>
+    </main>
 
-    <footer>© 2026 bentoBOX. — All rights reserved.</footer>
+    <footer>© 2026 BentoLab UI — BentoBOX.</footer>
   </div>
 
   <script>
     function setLang(lang) {
-      ['pt', 'en', 'es'].forEach(function(l) {
-        document.getElementById('lang-' + l).classList.toggle('active', l === lang);
-        document.getElementById('btn-' + l).classList.toggle('active', l === lang);
-      });
+      document.getElementById('lang-pt').classList.toggle('hidden', lang !== 'pt');
+      document.getElementById('lang-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('btn-pt').classList.toggle('active', lang === 'pt');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('subtitle').textContent = lang === 'pt'
+        ? 'Política de Privacidade • Última atualização: Dezembro de 2026'
+        : 'Privacy Policy • Last updated: December 2026';
     }
-    (function autoDetect() {
-      var nav = (navigator.language || 'pt').toLowerCase();
-      if (nav.startsWith('es')) setLang('es');
-      else if (nav.startsWith('pt')) setLang('pt');
-      else setLang('en');
-    })();
   </script>
 </body>
 </html>
